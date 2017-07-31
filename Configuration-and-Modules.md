@@ -1,12 +1,17 @@
 # Configuration and Modules
 
 ## Configuration
+
+### Config Format
+The config doesn't use the default forge format. Instead, it uses the JLSC (JSON-Like Structured Configuration) format. It's a fairly simple format, but if you have any trouble, feel free to contact me.
+
+### Options
 The config file offers two options that aren't modules. The `count` option defines how many random ores are generated, and defaults to 300. Feel free to decrease or increase this, but note that increasing too much will increase lag. Also note that this option can be increased freely, but if you decrease this, worlds that were generated with a higher count will have issues (however, the issues _should_ be fixed if you simply increase the count again, simply loading the world with a lower ore count _shouldn't_ break or corrupt it. The `convert` option is related to the customization feature, which is discussed (insert page here).
 
 ## Modules
-The config file also has the sub-section `modules`, which defines what modules are enabled. Right now there are 6 modules, MobEquip, DungeonLoot, Dimensionless, StarterKit, Altar, and YouTubeMode.
+The config file also has the sub-section `modules`, which defines what modules are enabled. Right now there are 6 modules, MobEquip, DungeonLoot, Dimensionless, StarterKit, Altar, and YouTubeMode, all of which can be enabled or disabled in the config.
 
-### MobEquip
+### Mob Equip
 Enabled by default, Mob Equip will randomly give Skeletons, Zombies, and Vindicators sets of Randores weapons and armor. About 20% of these mobs will get the items. Note that "Skeletons" and "Zombies" refers to all skeletons and all zombies, including variants such as wither skeletons and zombie pigmen. Both the Skeleton and the Zombie have the random chance to receive a Sword, Axe, Battleaxe, or Sledgehammer, or none, while the Vindicator may receive either the Axe, the Battleaxe, or none. Additionally, if the randomly selected material has armor, the mob will receive a full set of armor. There is also a very small chance that a randomly selected item will receive the Empowered enchantment.
 
 ### Dungeon Loot
