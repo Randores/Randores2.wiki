@@ -12,5 +12,5 @@ The craftinium forge, on the other hand, is the only way to smelt Randores ores.
 * 1 diamond; +3 speed
 * 1 emerald; +4 speed
 * 1 nether star; instantly max out speed
-* Another forge; add the speeds of the two forges
+* Another forge; add the speeds of the two forges  
 Although some may disagree with the decision to allow the forge to be upgrade, here is my reasoning: mods these days are rarely used alone, most are used in mod packs. Furthermore, there are many mods that allow for extreme industrialization, with extremely fast furnaces powered by various things. Since Randores ores cannot be smelted in the normal furnace, these advanced furnaces won't be able to smelt them. Therefore, it is necessary to provide an extremely fast method of smelting Randores ores, so Randores can be integrated with industrial mods.
