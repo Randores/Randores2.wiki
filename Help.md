@@ -1,0 +1,2 @@
+# Help
+If you are having trouble with randores, there are a few things you can do. If you have found a bug, please (create a new issue)[https://github.com/SocraticPhoenix/Randores2/issues/new]. If you are having trouble with the config, customization, or other aspect of the mod, feel free to ask about it in the (insert comments link here), or email be at socraticphoenix@gmail.com
