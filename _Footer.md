@@ -1,0 +1,1 @@
+[Contact Me](https://github.com/SocraticPhoenix/Randores2/wiki/Help) | [CurseForge Page](https://minecraft.curseforge.com/projects/randores) | [Report an Issue](https://github.com/SocraticPhoenix/Randores2/issues/new)
