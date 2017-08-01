@@ -26,7 +26,7 @@ These items are randomly added to each ore generated. These items, however, are 
 * Sledgehammer : 30%
 
 ## Function
-You probably recognize most of these items from the vanilla game, and the all do what you would expect - pickaxes mine stone, axes mine wood, etc. Two items, however, are not present in the vanilla game: Battleaxes and Sledgehammers. These two items were added to give variety to the weapons in the mod. Battleaxes can mine wood like axes, have very high damage, and are extremely slow to wield. Sledgehammers, on the other hand, have a weaker damage, are slightly faster, and deal massive knockback to whatever they hit.
+You probably recognize most of these items from the vanilla game, and they all do what you would expect - pickaxes mine stone, axes mine wood, etc. Two items, however, are not present in the vanilla game: Battleaxes and Sledgehammers. These two items were added to give variety to the weapons in the mod. Battleaxes can mine wood like axes, have very high damage, and are extremely slow to wield. Sledgehammers, on the other hand, have a weaker damage, are slightly faster, and deal massive knockback to whatever they hit.
 
 ## Material Tomes
 Since all of these items a randomly generated and added, and all of their damage/armor values are randomly generated as well, not even I know how powerful or weak a given ore will be. Therefore, any material may be crafted into a Material Tome, a book that contains information about the various properties of a material, as well as all it's recipes. To craft one of these tomes, simply combine a single material and a book.
