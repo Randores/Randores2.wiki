@@ -29,4 +29,4 @@ Randores is a mod that add 256^3 ores to the game. Of these ores, 300 are random
 * Randores will not support the vanilla furnace. Why? Because it's impossible - if it becomes possible, then I'll support it
 
 ## More Information
-For detailed information on features, configuration, customization, resource pack making, credits, and support, see the [wiki](https://github.com/SocraticPhoenix/Randores2/wiki).
+For detailed information on features, modpacks & licensing, configuration, customization, resource pack making, credits, and support, see the [wiki](https://github.com/SocraticPhoenix/Randores2/wiki).
