@@ -1,7 +1,7 @@
 # Customization
 
 ## Overview
-Randores 2 comes with the much requested feature of customization of ores and materials. Any property that Randores uses in it's definitions can be edited, allowing you to simply tweak spawn rates, or to create your own custom set of ores.
+Randores 2 comes with the much requested feature of customization of ores and materials. Any property that Randores uses in its definitions can be edited, allowing you to simply tweak spawn rates, or to create your own custom set of ores.
 
 ## How it Works
 When a world is loaded, Randores will first check for a customization file, named either `randores_custom.jlsc` or `randores_custom.cjlsc`. If either of these files exists, custom definitions will be loaded from these files. If the definitions do not exist, Randores will simply generate random ones. Whenever a player joins a world with custom definitions, all the definitions are set to them through the network, so the server can decide what definitions a client sees in the world. Normally, Randores will not save the generated definitions, as they can be generated from the world again when needed. However, you can set the configuration option `convert` to true to force Randores to convert random generated definitions to custom definitions. When `convert` is true, the first time a world is loaded (without custom definitions), Randores will generate the random definitions and save them to `randores_custom.jlsc`. The next time the world is loaded, this file will be detected and the definitions will be treated as custom definitions.
