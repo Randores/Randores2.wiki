@@ -8,13 +8,13 @@ _Tag Line:_ Over 9,000 ores! Over 9,000,000 ores! 16,777,216 ores!
 # Randores
 
 ## Overview
-Randores is a mod that add 256^3 ores to the game. Of these ores, 300 are randomly selected and added to each world. These ores can be used to craft different weapons, armor, tools, items and aesthetic blocks. Furthermore, tools and weapons can be enchanted with the `Empowered` enchantment to awake their latent abilities.
+Randores is a mod that add 256^3 ores to the game. Of these ores, 300 are randomly selected and added to each world. These ores can be used to craft different weapons, armor, tools, items and aesthetic blocks. Furthermore, tools and weapons can be enchanted with the _Empowered_ enchantment to awake their latent abilities.
 
 ## Feature Slam
 * 256^3 possible ores
 * 300 ores per world
 * Axes, Pickaxes, Shovels, Hoes, Swords, Sticks, Bows, Battleaxes, Sledgehammers, Torches and Bricks
-* Random abilities activated with the `Empowered` enchantment
+* Random abilities activated with the Empowered enchantment
 * A useless crafting table and a useful furnace
 * "Material Tomes" which show an ore's properties, abilities, and recipes
 * Some vague WAILA integration
