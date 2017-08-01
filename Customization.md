@@ -15,3 +15,8 @@ If you just want to quickly tweak some generated definitions, set `convert` to t
 ![](http://i.imgur.com/bT6GIXF.png)
 
 On the left is a list of all the definitions, and on the right are fields where you may set any of the properties of the definition. Below these two panes, and partially out of the image, you can add/edit/remove craftable items, properties, and abilities.
+
+## Setting up Definitions
+If you generate a world and add custom definitions afterwards, the ores already generated will break. There are two ways to get around this:
+1. Generated the world, add the custom definitions, delete all the chunk data, and re-load the world
+2. Create a folder with the world name, and add the custom definitions. Generate the world with the name of the folder
