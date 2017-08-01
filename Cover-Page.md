@@ -28,5 +28,14 @@ Randores is a mod that add 256^3 ores to the game. Of these ores, 300 are random
 * Randores will not support JEI or the minecraft recipe book. I've tried and failed, multiple times - if I figure out how to do it, great, but don't request it
 * Randores will not support the vanilla furnace. Why? Because it's impossible - if it becomes possible, then I'll support it
 
+## Credits
+See [this wiki page](https://github.com/SocraticPhoenix/Randores2/wiki/Credits) for a list of awesome people that made this mod possible.
+
+## Supported Languages
+Randores currently supports:
+* English (by me)
+* LOLCAT (by me)
+* German (by ACGamerYT)
+
 ## More Information
 For detailed information feature information, screenshots, modpacks & licensing, configuration, customization, resource pack making, credits, and support, see the [wiki](https://github.com/SocraticPhoenix/Randores2/wiki).
