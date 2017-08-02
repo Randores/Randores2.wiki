@@ -12,7 +12,7 @@ You may notice that Randores recognizes two formats, JLSC and CJLSC. The JLSC fo
 ## Editing the Definitions
 If you just want to quickly tweak some generated definitions, set `convert` to true in your config and edit the generated JLSC file with a text editor. Alternatively, I wrote up a small editor program that you can download [here](https://github.com/SocraticPhoenix/RandoresEditor/releases) (make sure you download the `-shadow.jar`, as it comes packaged with all the required libraries). The RandoresEditor can read files in both JLSC and CJLSC formats, and it can export to either format as well. It allows you to add, remove, and edit the various properties of each definition. Below is a screen grab of the editor:
 
-![](http://i.imgur.com/bT6GIXF.png)
+![](http://i.imgur.com/0DNvKix.png)
 
 On the left is a list of all the definitions, and on the right are fields where you may set any of the properties of the definition. Below these two panes, and partially out of the image, you can add/edit/remove craftable items, properties, and abilities.
 
