@@ -6,7 +6,12 @@
 The config doesn't use the default forge format. Instead, it uses the JLSC (JSON-Like Structured Configuration) format. It's a fairly simple format, but if you have any trouble, feel free to [contact me](https://github.com/SocraticPhoenix/Randores2/wiki/Help).
 
 ### Options
-The config file offers two options that aren't modules. The `count` option defines how many random ores are generated, and defaults to 300. Feel free to decrease or increase this, but note that increasing too much will increase lag. Also note that this option can be increased freely, but if you decrease this, worlds that were generated with a higher count will have issues (however, the issues _should_ be fixed if you simply increase the count again, simply loading the world with a lower ore count _shouldn't_ break or corrupt it). The `convert` option is related to the customization feature, which is discussed [here](https://github.com/SocraticPhoenix/Randores2/wiki/Customization).
+Below is a list of all configuration options, besides modules:
+
+* The `count` option defines how many random ores are generated, and defaults to 300. Feel free to decrease or increase this, but note that increasing too much will increase lag. Also note that this option can be increased freely, but if you decrease this, worlds that were generated with a higher count will have issues (however, the issues _should_ be fixed if you simply increase the count again, simply loading the world with a lower ore count _shouldn't_ break or corrupt it)
+* The `maxOres` option defines the maximum number of ores to try and generate per chunk. Randores randomly selects `X` ores to try and generate in each chunk (without replacement), where `X` is `min(maxOres, oreCount`)
+* The `convert` option is related to the customization feature, which is discussed [here](https://github.com/SocraticPhoenix/Randores2/wiki/Customization)
+* The `debug` option causes Randores to display debug information
 
 ## Modules
 The config file also has the sub-section `modules`, which defines what modules are enabled. Right now there are 6 modules, MobEquip, DungeonLoot, Dimensionless, StarterKit, Altar, and YouTubeMode, all of which can be enabled or disabled in the config.
