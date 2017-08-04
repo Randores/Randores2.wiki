@@ -4,7 +4,7 @@ Before you start developing a Randores addon, understand this: this tutorial is 
 ## Resources
 * Struggling with Java? Check out the [official Java tutorials](https://docs.oracle.com/javase/tutorial/)
 * Struggling with Forge? Check out the [official Forge documentation](https://mcforge.readthedocs.io/en/latest/)
-* Struggling with Randores? Email me at socraticphoenix@gmail.com, or post a topic on the [Minecraft Forge forums](http://www.minecraftforge.net/forum/) and tag me @Socratic_Phoenix
+* Struggling with Randores? Email me at socraticphoenix@gmail.com, or post a topic on the [Minecraft Forge forums](http://www.minecraftforge.net/forum/) and tag me `@Socratic_Phoenix`
 
 //TODO: finish the tut
 
