@@ -37,67 +37,7 @@ You can browse available versions either on the [CurseForge page](https://minecr
 > Note: Versions 1.x do not support addons and are not available in the Maven repository
 
 ## Examples
-Below is complete, working, `build.gradle` and `gradle.properties` example. They come from [the example Randores addon](https://github.com/Randores/RandoresGravel).
+Checkout the [the example Randores addon](https://github.com/Randores/RandoresGravel) for a working `build.gradle` and `gradle.properties` example.
 
-`build.gradle`
-```gradle
-buildscript {
-    repositories {
-        jcenter()
-        maven { url = "http://files.minecraftforge.net/maven" }
-    }
-    dependencies {
-        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
-    }
-}
-apply plugin: 'net.minecraftforge.gradle.forge'
-
-
-version = "1.0"
-archivesBaseName = "RandoresGravel"
-
-sourceCompatibility = targetCompatibility = '1.8'
-compileJava {
-    sourceCompatibility = targetCompatibility = '1.8'
-}
-
-minecraft {
-    version = "1.12-14.21.1.2387"
-    runDir = "run"
-    mappings = "snapshot_20170624"
-}
-
-repositories {
-    maven {
-        url "http://dl.bintray.com/meguy26/maven"
-    }
-}
-
-dependencies {
-    deobfProvided "com.gmail.socraticphoenix:Randores:${randoresVersion}:dev"
-    runtime "com.gmail.socraticphoenix:Randores:${randoresVersion}:shadow"
-}
-
-processResources {
-    inputs.property "version", project.version
-    inputs.property "mcversion", project.minecraft.version
-
-    from(sourceSets.main.resources.srcDirs) {
-        include 'mcmod.info'
-                
-        expand 'version':project.version, 'mcversion':project.minecraft.version
-    }
-        
-    from(sourceSets.main.resources.srcDirs) {
-        exclude 'mcmod.info'
-    }
-}
-```
-
-`gradle.properties`
-```properties
-org.gradle.jvmargs=-Xmx3G
-randoresVersion=2a1
-```
 
 [Next -->](https://github.com/Randores/Randores2/wiki/Creating-the-Addon)
