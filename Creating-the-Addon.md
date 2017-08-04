@@ -6,7 +6,7 @@ public class MyAddon extends AbstractRandoresPlugin {
 ```
 This addon class can be separate from your Mod class, or it can be the same class. If you want Randores to be a soft dependency (i.e. your mod can load without it), you should probably have the addon class separate.
 
-After you've created the addon class, you have to register it. To do this, you need a `public static` method that returns a `MyAddon`, as well as the `RandoresAddon` and `RandoresAddonProvider` annotations. This `RandoresAddon` annotation marks classes which have methods annotated by `RandoresAddonProvider`. Each method annotated with `RandoresAddonProvider` is used to get and register an addon.
+After you've created the addon class, you have to register it. To do this, you need a `public static` method that returns a `RandoresPlugin` (or a subclass of it), as well as the `RandoresAddon` and `RandoresAddonProvider` annotations. This `RandoresAddon` annotation marks classes which have methods annotated by `RandoresAddonProvider`. Each method annotated with `RandoresAddonProvider` is used to get and register an addon.
 ```java
 @RandoresAddon
 public class MyAddon extends AbstractRandoresPlugin {
