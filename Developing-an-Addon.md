@@ -100,4 +100,4 @@ org.gradle.jvmargs=-Xmx3G
 randoresVersion=2a1
 ```
 
-[--> Next](https://github.com/Randores/Randores2/wiki/Creating-the-Addon)
+[Next -->](https://github.com/Randores/Randores2/wiki/Creating-the-Addon)
