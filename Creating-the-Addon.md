@@ -20,4 +20,4 @@ public class MyAddon extends AbstractRandoresPlugin {
 ```
 In the addon provider method you can either create a new instance (as seen above), or return an instance that already exists. If your addon class is the same as your mod class, you'll want to do the latter. An example of this can be seen in the [example addon](https://github.com/Randores/RandoresGravel/blob/master/src/main/java/com/gmail/socraticphoenix/randoresgravel/RandoresGravel.java#L118).
 
-[<-- Previous](https://github.com/Randores/Randores2/wiki/Developing-an-Addon) | [Next -->](example.com)
+[<-- Previous](https://github.com/Randores/Randores2/wiki/Developing-an-Addon) | [Next -->](https://example.com)
