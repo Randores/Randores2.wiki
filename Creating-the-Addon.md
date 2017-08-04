@@ -10,6 +10,7 @@ After you've created the addon class, you have to register it. To do this, you n
 ```java
 @RandoresAddon
 public class MyAddon extends AbstractRandoresPlugin {
+
     @RandoresAddonProvider
     public static MyAddon createAddon() {
         return new MyAddon();
