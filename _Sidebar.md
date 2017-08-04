@@ -4,3 +4,4 @@
 [**Resource Packs**](https://github.com/SocraticPhoenix/Randores2/wiki/Resource-Packs)  
 [**Modpacks and Licensing**](https://github.com/SocraticPhoenix/Randores2/wiki/Modpacks-and-Licensing)  
 [**How it Works**](https://github.com/SocraticPhoenix/Randores2/wiki/How-it-Works)  
+[**Addons**](https://github.com/SocraticPhoenix/Randores2/wiki/Addons)
