@@ -19,7 +19,7 @@ repositories {
 
 dependencies {
     //Compile against the deobfuscated version of Randores, but don't use it at runtime
-    deobfProvided "com.gmail.socraticphoenix:Randores:${randoresVersion}:dev"
+    compileOnly "com.gmail.socraticphoenix:Randores:${randoresVersion}:dev"
     //Use the full, obfuscated, version of Randores at runtime
     runtime "com.gmail.socraticphoenix:Randores:${randoresVersion}:shadow"
 }
