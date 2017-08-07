@@ -10,3 +10,4 @@ Randores is a mod that adds 256^3 ores to the game, that's 16,777,216 ores. Alth
 * [Resource Packs](https://github.com/SocraticPhoenix/Randores2/wiki/Resource-Packs)
 * [Modpacks and Licensing](https://github.com/SocraticPhoenix/Randores2/wiki/Modpacks-and-Licensing)
 * [How it Works](https://github.com/SocraticPhoenix/Randores2/wiki/How-it-Works)
+* [Addons](https://github.com/Randores/Randores2/wiki/Addons)
